@@ -1,0 +1,47 @@
+/* استدعاء Tailwind بالمعمارية الجديدة */
+@import 'tailwindcss';
+
+/* تعريف الهوية البصرية الرسمية للاستخدام في جميع أنحاء الموقع */
+@theme {
+  --color-primary: #0f172a; /* لون كحلي/رمادي داكن رسمي للنصوص والعناوين */
+  --color-accent: #0284c7; /* لون أزرق احترافي للأزرار والروابط */
+  --color-surface: #f8fafc; /* لون أبيض مائل للرمادي الفاتح جداً للخلفيات */
+  --font-sans: 'Inter', system-ui, sans-serif; /* خط هندسي عصري ونظيف */
+}
+
+/* إعدادات الجسم الأساسية */
+body {
+  background-color: #ffffff;
+  color: var(--color-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* =========================================
+   Premium Custom Scrollbar (Enterprise UI)
+   ========================================= */
+
+/* 1. دعم متصفح Firefox (الشائع في Ubuntu) */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #cbd5e1 #f8fafc;
+}
+
+/* 2. دعم متصفحات Chrome / Edge / Safari */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f8fafc;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #cbd5e1;
+  border-radius: 10px;
+  border: 3px solid #f8fafc;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #0284c7;
+}
